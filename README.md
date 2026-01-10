@@ -2,9 +2,9 @@
 
 ### Dotfiles for my MacBook contains:
 - NvChad config
-- ZSHRC config
-- OhMyZsh config
-- P10k config
+- Alacritty
+- Starship
+- ZSHRC
 
 ---
 
