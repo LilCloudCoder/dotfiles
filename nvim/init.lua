@@ -35,3 +35,8 @@ require "autocmds"
 vim.schedule(function()
   require "mappings"
 end)
+vim.opt.guicursor = '' -- Or vim.opt.guicursor = ''
+vim.cmd(":set number")
+vim.cmd(":set nowrap")
+vim.cmd(":ShowkeysToggle")
+

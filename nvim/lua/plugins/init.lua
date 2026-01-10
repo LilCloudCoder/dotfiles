@@ -12,8 +12,13 @@ return {
       require "configs.lspconfig"
     end,
   },
-
-  -- test new blink
+{ "nvzone/showkeys", cmd = "ShowkeysToggle" },
+{
+    "nvzone/floaterm",
+    dependencies = "nvzone/volt",
+    opts = {},
+    cmd = "FloatermToggle",
+}           -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
   -- {

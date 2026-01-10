@@ -1,0 +1,14 @@
+window:
+  opacity: 0.88   # 0.85–0.92 is the sweet spot
+  padding:
+    x: 10
+    y: 10
+  decorations: none   # 🔥 removes title bar
+
+font:
+  normal:
+    family: JetBrainsMono Nerd Font
+  size: 13
+
+cursor:
+  style: underline

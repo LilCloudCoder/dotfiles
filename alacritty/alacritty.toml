@@ -1,0 +1,73 @@
+# =========================
+# WINDOW — SILENT
+# =========================
+[window]
+opacity = 0.75
+blur = true
+decorations = "None"
+startup_mode = "Windowed"
+dynamic_title = false
+
+[window.padding]
+x = 14
+y = 14
+
+# =========================
+# FONT — READABILITY FIRST
+# =========================
+[font]
+size = 13
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+[cursor]
+style = { shape = "Underline", blinking = "Off" }
+thickness = 0.2
+unfocused_hollow = false
+
+# =========================
+# SCROLLING — ENOUGH, NOT MORE
+# =========================
+[scrolling]
+history = 20000
+multiplier = 2
+
+# =========================
+# SELECTION
+# =========================
+[selection]
+save_to_clipboard = true
+
+# =========================
+# ENV
+# =========================
+[env]
+TERM = "xterm-256color"
+
+# =========================
+# NO BELL. NO DISTRACTION.
+# =========================
+[bell]
+duration = 0
+
+# =========================
+# COLORS — MONK NIGHT
+# =========================
+[colors.primary]
+background = "#0b0d12"
+foreground = "#c7cdd9"
+
+[colors.cursor]
+text = "#0b0d12"
+cursor = "#c7cdd9"
+
+[colors.normal]
+black   = "#0b0d12"
+red     = "#d16d6d"
+green   = "#8fbf9f"
+yellow  = "#c2b38b"
+blue    = "#7f9fdc"
+magenta = "#a99fdc"
+cyan    = "#8bbec7"
+white   = "#c7cdd9"
