@@ -1,6 +1,15 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls", "pyright", "gopls", "rust-analyzer", "jdlts", "clangd", "typescript-language-server" }
-vim.lsp.enable(servers)
+-- enable default servers
+local servers = {
+  "html",
+  "cssls",
+  "pyright",
+  "gopls",
+  "rust_analyzer",
+  "jdtls",
+  "clangd",
+  "tsserver",
+}
 
--- read :h vim.lsp.config for changing options of lsp servers 
+vim.lsp.enable(servers)

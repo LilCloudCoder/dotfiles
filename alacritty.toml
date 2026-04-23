@@ -2,11 +2,13 @@
 # WINDOW — SILENT
 # =========================
 [window]
-opacity = 0.75
+opacity = 0.3
 blur = true
 decorations = "None"
 startup_mode = "Windowed"
 dynamic_title = false
+dimensions = { columns = 140, lines = 40 }
+position = { x = 280, y = 190 }
 
 [window.padding]
 x = 14
@@ -16,11 +18,10 @@ y = 14
 # FONT — READABILITY FIRST
 # =========================
 [font]
-size = 13
+size = 13.4
 
 [font.normal]
 family = "JetBrainsMono Nerd Font"
-style = "Regular"
 [cursor]
 style = { shape = "Underline", blinking = "Off" }
 thickness = 0.2
@@ -50,24 +51,30 @@ TERM = "xterm-256color"
 # =========================
 [bell]
 duration = 0
-
-# =========================
-# COLORS — MONK NIGHT
-# =========================
 [colors.primary]
-background = "#0b0d12"
-foreground = "#c7cdd9"
+background = "#080b10"
+foreground = "#b7c0cc"
 
 [colors.cursor]
-text = "#0b0d12"
-cursor = "#c7cdd9"
+text = "#080b10"
+cursor = "#b7c0cc"
 
 [colors.normal]
-black   = "#0b0d12"
-red     = "#d16d6d"
+black   = "#05070a"
+red     = "#d16973"
 green   = "#8fbf9f"
-yellow  = "#c2b38b"
-blue    = "#7f9fdc"
-magenta = "#a99fdc"
-cyan    = "#8bbec7"
-white   = "#c7cdd9"
+yellow  = "#c9c27f"
+blue    = "#7aa2f7"
+magenta = "#b48ead"
+cyan    = "#7dcfff"
+white   = "#cfd7e6"
+
+[colors.bright]
+black   = "#1a1d23"
+red     = "#ff7a85"
+green   = "#9fe0af"
+yellow  = "#e0d98a"
+blue    = "#8ab4ff"
+magenta = "#c6a0f6"
+cyan    = "#89ddff"
+white   = "#ffffff"

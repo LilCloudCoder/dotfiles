@@ -18,7 +18,7 @@ return {
     dependencies = "nvzone/volt",
     opts = {},
     cmd = "FloatermToggle",
-}           -- test new blink
+},           -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
   -- {
@@ -29,5 +29,8 @@ return {
   --      "html", "css"
   -- 		},
   -- 	},
-  -- },
+ {
+  "github/copilot.vim",
+  lazy = false,
+} -- },
 }

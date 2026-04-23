@@ -3,7 +3,7 @@
 local M = {}
 
 M.base46 = {
-  theme = "mountain",
+  theme = "github_dark",
   transparency = true,
   -- UI Highlighting must be inside base46 in v3.0
   hl_override = {
@@ -44,8 +44,7 @@ M.ui = {
     order = { "treeOffset", "buffers", "tabs", "btns" }, -- NvUI 3.0 order
   },
   statusline = {
-    theme = "minimal",
-    -- separator_style = "round",
+    theme = "vscode_colored",
   }
 }
 --

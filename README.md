@@ -1,12 +1,7 @@
-## DOTFIlES
+# FAHHHH-lab Environment's dotfiles
 
-### Dotfiles for my MacBook contains:
-- NvChad config
-- Alacritty
-- Starship
-- ZSHRC
-
----
-
-*If You like my setup you can definately clone it and use*
-*Thanks for visiting!*
+## includes:
+- **zshrc**
+- **alacritty.yml**
+- **nvim**
+- **p10k.zsh**
