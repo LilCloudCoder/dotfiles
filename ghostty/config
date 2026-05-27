@@ -1,0 +1,23 @@
+theme = Kanagawa Dragon
+
+font-family = "JetBrainsMono Nerd Font"
+font-size = 13
+
+window-padding-x = 16
+window-padding-y = 16
+
+macos-titlebar-style = hidden
+window-theme = dark
+
+cursor-style = bar
+
+copy-on-select = clipboard
+confirm-close-surface = false
+
+shell-integration = zsh
+
+# smoother rendering
+custom-shader-animation = true
+
+# smoother resize feeling
+window-save-state = always
